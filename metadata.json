@@ -1,0 +1,7 @@
+{
+  "name": "Copy of StudioAI: Realistic Composite Studio",
+  "description": "A high-end AI tool that seamlessly combines separate photos of people or objects into a single, professional-grade studio composite. Achieve realistic lighting, shadows, and perspective with Gemini-powered image synthesis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
